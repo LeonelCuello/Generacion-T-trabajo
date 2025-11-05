@@ -1,0 +1,42 @@
+{
+  "ProveedorInsumo": [
+    {
+      "nombre": "Distribuidora Central",
+      "cuit": "30-12345678-9",
+      "telefono": "1122334455",
+      "email": "proveedor@distribuidora.com",
+      "direccion": "Av. de los Sabores 123",
+      "ciudad": "Buenos Aires",
+      "provincia": "Buenos Aires",
+      "pais": "Argentina",
+      "idProveedorInsumo": 1
+    }
+  ],
+  "CategoriaPlato": [],
+  "Plato": [],
+  "Cliente": [],
+  "EmpleadoRestaurante": [
+    {
+      "nombre": "Juan Pérez",
+      "dni": "40123456",
+      "rol": "Mozo",
+      "sueldo": "250000",
+      "email": "juan.perez@cafeteria.com",
+      "fechaIngreso": "2024-03-15",
+      "idEmpleadoRestaurante": 1
+    },
+    {
+      "nombre": "asdas",
+      "dni": "asda",
+      "rol": "asdad",
+      "sueldo": "asda",
+      "email": "asda",
+      "fechaIngreso": "asda",
+      "idEmpleado": null
+    }
+  ],
+  "CompraInsumo": [],
+  "DetalleCompraInsumo": [],
+  "Pedido": [],
+  "DetallePedido": []
+}
